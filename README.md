@@ -185,11 +185,11 @@ Customer-Segmentation/
 
 ## 👤 Author
 
-**Your Name**
+**Muhammad Bilal**
 
-- 🌐 LinkedIn: [your-linkedin-profile](https://linkedin.com/in/your-profile)
-- 📧 Email: your.email@example.com
-- 💼 GitHub: [@your-username](https://github.com/your-username)
+- 🌐 LinkedIn: https://www.linkedin.com/in/bilal-nadeem-25b863274/
+- 📧 Email: bilalnadeem4786@gmail.com
+- 💼 GitHub: https://github.com/bilalnadeem46
 
 ---
 
